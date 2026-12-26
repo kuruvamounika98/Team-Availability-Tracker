@@ -1,196 +1,102 @@
-\# Team Availability Tracker
+**TEAM AVAILABILITY TRACKER**
 
+A responsive web-based application that helps teams view and manage the availability of their members. Users can easily check each member's status and update availability with instant feedback.
 
+**SCREENSHOTS**
 
-A simple Team Availability Tracker that helps teams check and update the availability of their members. It is designed for teams who want to manage member availability easily.
+**Desktop View**
 
+![Desktop Screenshot](Screenshot.png)
 
+**Mobile View**
 
-\## Screenshots
+![Mobile Screenshot](Mobile-Screenshot.png)
 
+**TECHNOLOGIES USED**
 
+- Python
+- Flask
+- SQLite
+- HTML
+- CSS
+- JavaScript (Fetch API)
 
-\### Desktop View
+**HOW TO RUN THE PROJECT**
 
-!\[Desktop Screenshot](screenshot.png)
+Requirements: Python 3.10 or newer.
 
-
-
-\### Mobile View
-
-!\[Mobile Screenshot](Mobile-Screenshot.png)
-
-
-
-\## Built With
-
-
-
-\- Python
-
-\- Flask
-
-\- SQLite
-
-\- HTML
-
-\- CSS
-
-\- JavaScript (Fetch API)
-
-
-
-\## Run It on Your Computer
-
-
-
-\*\*Requirements:\*\* Python 3.10 or newer.
-
-
-
-\### Windows
-
-
+**Windows**
 
 ```bash
-
 python -m venv .venv
-
-.venv\\Scripts\\python -m pip install -r requirements.txt
-
-.venv\\Scripts\\python app.py
-
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python app.py
 ```
 
-
-
-\### macOS / Linux
-
-
+**macOS / Linux**
 
 ```bash
-
 python3 -m venv .venv
-
 .venv/bin/python -m pip install -r requirements.txt
-
 .venv/bin/python app.py
-
 ```
 
-
-
-Open this URL in your browser:
-
-
+Open in your browser:
 
 `http://127.0.0.1:5000`
 
-
-
-\## API
-
-
+**API ENDPOINTS**
 
 | Method | Path | Description |
-
 |---|---|---|
-
 | GET | `/members` | Get all team members |
+| PATCH | `/members/<id>` | Update member availability |
 
-| PATCH | `/members/<id>` | Update a member's availability |
-
-
-
-Example request body:
-
-
+Example request:
 
 ```json
-
 {
-
-&#x20; "available": true
-
+  "available": true
 }
-
 ```
 
+**TESTING**
 
+- Tested GET and PATCH API endpoints.
+- Verified availability updates.
+- Tested invalid request data.
+- Tested unknown member IDs.
+- Verified SQLite database persistence.
+- Tested failure handling using `FAIL_PATCH=1`.
+- Checked the mobile layout.
 
-\## How I Tested It
+**Test Results: 13 Passed, 0 Failed**
 
-
-
-\- Started the Flask server and checked the application in the browser.
-
-\- Tested GET and PATCH API routes.
-
-\- Tested valid and invalid availability updates.
-
-\- Tested unknown member IDs.
-
-\- Tested database persistence.
-
-\- Tested failure handling using `FAIL\_PATCH=1`.
-
-\- Checked the mobile layout.
-
-
-
-\*\*Checker Result:\*\* 13 passed, 0 failed.
-
-
-
-\## Project Structure
-
-
+**PROJECT STRUCTURE**
 
 ```text
-
 app.py
-
 members.json
-
 requirements.txt
-
 static/
-
-&#x20;   index.html
-
-&#x20;   app.js
-
-&#x20;   style.css
-
+    index.html
+    app.js
+    style.css
 Screenshot.png
-
 Mobile-Screenshot.png
-
 ```
 
+**WHAT I LEARNED**
 
+- Building web applications using Flask.
+- Creating REST API endpoints.
+- Working with SQLite databases.
+- Connecting frontend and backend using JavaScript Fetch API.
+- Handling API errors.
+- Testing responsive layouts.
 
-\## What I Learned
+**CREDITS**
 
+Developed as part of the VirtualWorks Full Stack Development Internship – Task 5.
 
-
-\- Building web applications using Flask.
-
-\- Creating REST API endpoints.
-
-\- Working with SQLite databases.
-
-\- Using JavaScript Fetch API to communicate with the backend.
-
-\- Handling API errors and updating the user interface.
-
-\- Testing responsive layouts for mobile devices.
-
-
-
-\## Credits
-
-
-
-This project was developed as part of the VirtualWorks Full Stack Development Internship Task 5. No external images or icons were used.
-
+No external images or icons were used.
