@@ -6,7 +6,7 @@ A responsive web-based application that helps teams view and manage the availabi
 
 **Desktop View**
 
-![Desktop Screenshot](Screenshot.png)
+![Desktop Screenshot](screenshot.png)
 
 **Mobile View**
 
