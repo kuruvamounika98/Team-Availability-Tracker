@@ -1,0 +1,133 @@
+
+:root {
+  --ink: #1d1d1f;
+  --muted: #6b6b70;
+  --line: #e3e3e6;
+  --bg: #f7f7f8;
+  --accent: #2f6fde;
+  --ok: #2e7d32;
+  --bad: #c62828;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 1.8rem;
+}
+
+.count {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+#message {
+  color: var(--muted);
+  margin: 12px 0;
+  min-height: 24px;
+}
+
+.error {
+  color: var(--bad);
+}
+
+.muted {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+}
+
+.card {
+  padding: 18px;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  transition: background .2s, border-color .2s;
+  background: white;
+}
+
+.card h2 {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+.card p {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+.card.on {
+  background: #e8f5e9;
+  border-color: #66bb6a;
+}
+
+.card.off {
+  background: #eeeeee;
+  border-color: #bdbdbd;
+}
+
+.card.pending {
+  opacity: .7;
+  cursor: wait;
+}
+
+.card label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin: 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.card input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--ok);
+  cursor: pointer;
+}
+
+.card input:disabled {
+  cursor: wait;
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 18px 14px 32px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+}
